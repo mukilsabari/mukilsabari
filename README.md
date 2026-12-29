@@ -1,12 +1,6 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mukilsabari/mukilsabari/main/banner.jpg"
-       width="100%"
-       alt="Mukil Sabari Profile Banner">
-</p>
 
----
 
-# 👋 Hi, I'm Mukil Sabari B
+# 👋 Hi, I'm Mukil Sabari 
 
 ### Computer Science Engineering Student | AI/ML | Cybersecurity | Software Development
 
