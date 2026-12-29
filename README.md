@@ -1,8 +1,11 @@
 <p align="center">
-  <img src="banner.jpg" width="100%" alt="Profile Banner">
+  <img src="https://raw.githubusercontent.com/mukilsabari/mukilsabari/main/banner.jpg"
+       width="100%"
+       alt="Mukil Sabari Profile Banner">
 </p>
 
 ---
+
 # 👋 Hi, I'm Mukil Sabari B
 
 ### Computer Science Engineering Student | AI/ML | Cybersecurity | Software Development
