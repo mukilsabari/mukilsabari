@@ -1,70 +1,83 @@
 
+<h1 align="center">👋 Hi, I'm Mukil Sabari B</h1>
 
-# 👋 Hi, I'm Mukil Sabari 
+<h3 align="center">
+  Computer Science Engineering Student | AI/ML | Cybersecurity | Software Development
+</h3>
 
-### Computer Science Engineering Student | AI/ML | Cybersecurity | Software Development
+<p align="center">
+  🎓 Third-Year B.E. CSE Student at Sri Ramakrishna Engineering College, Coimbatore
+</p>
 
-🎓 Third-year CSE student at **Sri Ramakrishna Engineering College, Coimbatore**.
-
-I'm interested in building practical solutions using Artificial Intelligence, Machine Learning, Cybersecurity and Software Development. I enjoy exploring emerging technologies, improving my problem-solving skills and working on real-world projects.
+<p align="center">
+  <a href="https://github.com/mukilsabari">
+    <img src="https://img.shields.io/badge/GitHub-mukilsabari-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:mukilsabari17@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing B.E. Computer Science and Engineering.
-- 🏫 Sri Ramakrishna Engineering College, Coimbatore.
-- 🤖 Interested in AI, Machine Learning and Graph Neural Networks.
-- 🔐 Exploring Cybersecurity, Network Security and Ethical Hacking.
-- 💻 Practicing programming and problem-solving.
-- 🚀 Interested in developing practical technology solutions.
-- 🌱 Currently learning and improving my technical skills.
+I'm a Computer Science and Engineering student passionate about exploring and developing practical solutions using emerging technologies.
+
+- 🔭 Interested in Artificial Intelligence, Machine Learning and Cybersecurity.
+- 🌱 Currently improving my skills in Data Structures, Java and problem-solving.
+- 🛡️ Exploring Network Security, Ethical Hacking and Graph Neural Networks.
+- 💡 Interested in building real-world projects and learning new technologies.
+- 🎯 Focused on improving my technical knowledge and development skills.
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | Period | Status |
+| Qualification | Institution | Duration | Status |
 |---|---|---|---|
-| B.E. Computer Science and Engineering | Sri Ramakrishna Engineering College, Coimbatore | Sep 2024 – Present | Pursuing |
-| Higher Secondary Education (12th) | T.M.H.N.U. Matriculation Higher Secondary School | Jun 2022 – Jun 2024 | Completed |
+| B.E. Computer Science and Engineering | Sri Ramakrishna Engineering College, Coimbatore | 2024 – 2028 | Pursuing |
+| Higher Secondary (12th) | T.M.H.N. Matriculation Higher Secondary School | 2022 – 2024 | Completed |
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,mysql" />
+</p>
 
-**AI & Machine Learning**
+### AI / Machine Learning
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
-![Graph Neural Networks](https://img.shields.io/badge/Graph_Neural_Networks-6A5ACD?style=for-the-badge)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-008B8B?style=for-the-badge)
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Graph%20Neural%20Networks-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Analytics-008080?style=for-the-badge" />
+</p>
 
-**Cybersecurity**
+### Cybersecurity
 
-![Network Security](https://img.shields.io/badge/Network_Security-1F6FEB?style=for-the-badge)
-![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-228B22?style=for-the-badge)
-![DDoS Detection](https://img.shields.io/badge/DDoS_Detection-B22222?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=linux" />
+  <img src="https://img.shields.io/badge/Network%20Security-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ethical%20Hacking-20232A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DDoS%20Detection-DC143C?style=for-the-badge" />
+</p>
 
-**Tools & Development**
+### Tools & Technologies
 
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Snort](https://img.shields.io/badge/Snort-EE0000?style=for-the-badge)
-![PyShark](https://img.shields.io/badge/PyShark-3776AB?style=for-the-badge)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,fastapi,flask,mysql,sqlite,vscode" />
+</p>
+
+- Wireshark
+- Snort
+- PyShark
+- Kali Linux
+- GraphSAGE
+- Graph Attention Networks (GAT)
 
 ---
 
@@ -72,36 +85,36 @@ I'm interested in building practical solutions using Artificial Intelligence, Ma
 
 ### 1. Real-Time DDoS Attack Detection Using Graph Neural Networks
 
-A network intrusion detection project focused on identifying DDoS attacks using graph-based machine learning.
-
+- Developing a network intrusion detection system using Graph Neural Networks.
 - Processes network traffic using PyShark.
-- Extracts packet-level network features.
-- Represents network communication as graphs.
-- Explores GraphSAGE and Graph Attention Networks (GAT) for classification.
+- Represents network communication as graph structures.
+- Uses GraphSAGE and Graph Attention Networks (GAT) for network traffic classification.
+- Focuses on identifying potential DDoS attacks.
 
-**Technologies:** Python, PyShark, Graph Neural Networks, Network Security.
+**Technologies:** Python, PyShark, GraphSAGE, GAT, Flask
+
+🔗 **Repository:** [GNN Project](https://github.com/mukilsabari/GNNShield-DDoS-Detection)
 
 ### 2. Smart Attendance System
 
-A Java-based attendance management system with a web dashboard.
+- Developed a Java-based attendance management system.
+- Implemented student and attendance management.
+- Created a web dashboard to display attendance information.
+- Used Java HTTP Server for backend communication.
 
-- Student and attendance management.
-- Java-based backend and local HTTP server.
-- Web interface for attendance information.
+**Technologies:** Java, HTML, CSS, JavaScript
 
-**Technologies:** Java, HTML, CSS, JavaScript.
-
-🔗 [View Repository](https://github.com/mukilsabari/SmartAttendanceSystem)
+🔗 **Repository:** [Smart Attendance System](https://github.com/mukilsabari/SmartAttendanceSystem)
 
 ### 3. ReAlux AI – Aluminium Dross Recovery Prediction
 
-An AI-powered project focused on aluminium dross recovery prediction and recommendation.
+- Working on an AI-powered aluminium dross recovery prediction system.
+- Aims to predict recoverable metal and aluminium oxide recovery.
+- Provides recommendations based on material composition.
 
-- Uses material composition and characterization inputs.
-- Aims to estimate recoverable metal and alumina.
-- Provides quality classification and recovery recommendations.
+**Technologies:** Python, Machine Learning, FastAPI
 
-**Technologies:** AI/ML, Python, FastAPI.
+🔗 **Repository:** [ReAlux AI](https://github.com/selvakumar-22/ReAlux-AI)
 
 **Status:** In Progress
 
@@ -109,23 +122,30 @@ An AI-powered project focused on aluminium dross recovery prediction and recomme
 
 ## 💼 Internship Experience
 
-**Ether Services**
-- Role: Intern
-- Duration: June–July 2026
-- Experience: One month
+### 1. CodeAlpha
 
-**CodeAlpha**
-- Internship completed.
+- **Role:** Intern
+- **Duration:** November – December 2025 (2 Months)
+- **Status:** Completed
+- Gained practical experience through internship tasks and project-based learning.
+
+### 2. Ether Services
+
+- **Role:** Intern
+- **Duration:** June – July 2026 (1 Month)
+- **Status:** Completed
+- Gained industry exposure and practical experience in a professional working environment.
 
 ---
 
 ## 📜 Certifications & Cybersecurity
 
-**TryHackMe – Cybersecurity Practical Learning**
+### TryHackMe – Cybersecurity Practical Learning
 
-- Username: `mukilsabari17`
-- Global Ranking: Top 3%
-- Hacker Level: 8
+- **Username:** `mukilsabari17`
+- **Global Ranking:** Top 3%
+- **Hacker Level:** 8
+- Practising cybersecurity concepts through hands-on learning and challenges.
 
 ---
 
@@ -145,6 +165,9 @@ An AI-powered project focused on aluminium dross recovery prediction and recomme
   <a href="https://www.hackerrank.com/profile/mukilsabari17">
     <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
   </a>
+  <a href="https://tryhackme.com/p/mukilsabari17">
+    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
+  </a>
 </p>
 
 ---
@@ -152,12 +175,12 @@ An AI-powered project focused on aluminium dross recovery prediction and recomme
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mukilsabari&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukilsabari&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mukilsabari&theme=tokyonight" height="180" alt="GitHub Statistics"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mukilsabari&theme=tokyonight" height="180" alt="Repository Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mukilsabari&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=mukilsabari&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
@@ -172,16 +195,24 @@ An AI-powered project focused on aluminium dross recovery prediction and recomme
 
 ## 🤝 Connect With Me
 
-- 📧 Email: [mukilsabari17@gmail.com](mailto:mukilsabari17@gmail.com)
-- 💼 LinkedIn: [Mukil Sabari B](https://www.linkedin.com/in/mukil-sabari-284b1a328/)
-- 🐙 GitHub: [@mukilsabari](https://github.com/mukilsabari)
+<p align="center">
+  <a href="mailto:mukilsabari17@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mukil-sabari-284b1a328/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/mukilsabari">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <i>Learning. Building. Exploring. Improving.</i>
+  <b>Learning. Building. Improving. 🚀</b>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mukilsabari&style=flat-square&color=6654A3" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=mukilsabari&style=flat-square&color=6654A3" alt="Profile Views" />
 </p>
